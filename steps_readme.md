@@ -29,4 +29,5 @@ trying to boot the ventoy.img using Grub or chainloading it.
 apperantly legency   PC are difficult ,so trying to use memdisk from syslinux
 
 sudo apt install syslinux-common
+
 sudo cp /usr/lib/syslinux/memdisk /
