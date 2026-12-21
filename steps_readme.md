@@ -3,7 +3,7 @@ NOTE THIS IS A PSUEDO README ,ONLY MEANT FOR THE DEV. (NOTING HIS STEPS IN HIS  
 
 __ create empty 50mb file fill with binary 0
 
-I was nasm to create this 50mb 
+I use nasm to create this 50mb 
 
 times 586000 DB 0
 
