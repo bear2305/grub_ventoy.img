@@ -36,7 +36,7 @@ sudo cp /usr/lib/syslinux/memdisk /
 } DID NOT WORK
 
 -----------------------------------------------------
-ONLY ONE OPTION: MODIFIYING THE BOOT CODE LOGIC
+ONLY ONE OPTION left : MODIFIYING THE BOOT CODE LOGIC
 -----------------------------------------------------
 That is the project current stage
 
