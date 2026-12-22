@@ -38,5 +38,5 @@ sudo cp /usr/lib/syslinux/memdisk /
 -----------------------------------------------------
 ONLY ONE OPTION: MODIFIYING THE BOOT CODE LOGIC
 -----------------------------------------------------
-That the project current stage
+That is the project current stage
 
